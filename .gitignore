@@ -1,0 +1,9 @@
+data/
+models/
+results/
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.pth
+*.state
